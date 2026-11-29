@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "name_policy": {
+    "name": "lsa",
+    "note": "所有姓名统一填写汉语拼音 lsa，禁止汉字姓名；student_id 仅用于区分。"
+  },
+  "source_policy": {
+    "authoritative_source": "真实提交文件夹扫描（scan 命令）",
+    "fallback": "资料包未附真实提交物，seed 生成可复现演示数据（20人 x 6挑战）",
+    "authority_order": [
+      "提交文件夹",
+      "群文件清单",
+      "聊天记录"
+    ]
+  },
+  "students": [
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S01",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S02",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S03",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S04",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S05",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S06",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S07",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S08",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S09",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S10",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S11",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S12",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S13",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S14",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S15",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S16",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S17",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S18",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S19",
+      "cohort": "Elite20"
+    },
+    {
+      "name": "lsa",
+      "name_pinyin": "lsa",
+      "student_id": "S20",
+      "cohort": "Elite20"
+    }
+  ],
+  "challenges": {
+    "C2A": {
+      "title": "工具链与提案",
+      "required_files": [
+        {
+          "key": "proposal",
+          "label": "方案设计",
+          "pattern": "*_C2A_方案设计.md",
+          "ext": "md",
+          "required": true
+        },
+        {
+          "key": "ai-log",
+          "label": "AI日志",
+          "pattern": "*_C2A_AI日志.md",
+          "ext": "md",
+          "required": true
+        }
+      ],
+      "levels": [
+        "跑通工具链",
+        "完成提案",
+        "含验证",
+        "可复用模板"
+      ]
+    },
+    "C4B": {
+      "title": "文章与结构化输出",
+      "required_files": [
+        {
+          "key": "article",
+          "label": "文章",
+          "pattern": "*_C4B_article.html",
+          "ext": "html",
+          "required": true
+        },
+        {
+          "key": "ai-log",
+          "label": "AI日志",
+          "pattern": "*_C4B_AI日志.md",
+          "ext": "md",
+          "required": true
+        }
+      ],
+      "levels": [
+        "生成初稿",
+        "排版达标",
+        "配图与引用",
+        "可发布"
+      ]
+    },
+    "C4C": {
+      "title": "作业自动求解与排版",
+      "required_files": [
+        {
+          "key": "homework-solver",
+          "label": "技能包",
+          "pattern": "*_C4C_homework-solver.*",
+          "ext": "skill",
+          "required": true
+        },
+        {
+          "key": "proposal",
+          "label": "方案设计",
+          "pattern": "*_C4C_方案设计.md",
+          "ext": "md",
+          "required": true
+        },
+        {
+          "key": "output",
+          "label": "输出PDF",
+          "pattern": "*_C4C_output.pdf",
+          "ext": "pdf",
+          "required": true
+        },
+        {
+          "key": "verification",
+          "label": "验证报告",
+          "pattern": "*_C4C_验证报告.md",
+          "ext": "md",
+          "required": true
+        },
+        {
+          "key": "teaching",
+          "label": "教学说明",
+          "pattern": "*_C4C_教学说明.md",
+          "ext": "md",
+          "required": true
+        },
+        {
+          "key": "ai-log",
+          "label": "AI日志",
+          "pattern": "*_C4C_AI日志.md",
+          "ext": "md",
+          "required": true
+        },
+        {
+          "key": "takeaway",
+          "label": "拿来说明",
+          "pattern": "*_C4C_拿来说明.md",
+          "ext": "md",
+          "required": true
+        }
+      ],
+      "levels": [
+        "跑通 starter kit",
+        "扩展输入格式",
+        "真实作业 correct PDF",
+        "完整系统+模型对比"
+      ]
+    },
+    "C4D": {
+      "title": "数据集与分析",
+      "required_files": [
+        {
+          "key": "dataset",
+          "label": "数据集",
+          "pattern": "*_C4D_dataset.json",
+          "ext": "json",
+          "required": true
+        },
+        {
+          "key": "analysis",
+          "label": "分析说明",
+          "pattern": "*_C4D_analysis.md",
+          "ext": "md",
+          "required": true
+        },
+        {
+          "key": "ai-log",
+          "label": "AI日志",
+          "pattern": "*_C4D_AI日志.md",
+          "ext": "md",
+          "required": true
+        }
+      ],
+      "levels": [
+        "取数",
+        "清洗",
+        "建模",
+        "洞察闭环"
+      ]
+    },
+    "C5A": {
+      "title": "Agent 构建",
+      "required_files": [
+        {
+          "key": "agent",
+          "label": "技能包",
+          "pattern": "*_C5A_agent.skill",
+          "ext": "skill",
+          "required": true
+        },
+        {
+          "key": "demo",
+          "label": "演示说明",
+          "pattern": "*_C5A_demo.md",
+          "ext": "md",
+          "required": true
+        },
+        {
+          "key": "ai-log",
+          "label": "AI日志",
+          "pattern": "*_C5A_AI日志.md",
+          "ext": "md",
+          "required": true
+        }
+      ],
+      "levels": [
+        "单轮 Agent",
+        "工具调用",
+        "多步工作流",
+        "自主复盘"
+      ]
+    },
+    "C6A": {
+      "title": "提交数据仪表盘",
+      "required_files": [
+        {
+          "key": "design",
+          "label": "方案设计",
+          "pattern": "*_C6A_方案设计.md",
+          "ext": "md",
+          "required": true
+        },
+        {
+          "key": "data",
+          "label": "结构化数据",
+          "pattern": "*_C6A_submissions.json",
+          "ext": "json",
+          "required": true
+        },
+        {
+          "key": "dashboard",
+          "label": "网站代码",
+          "pattern": "*_C6A_index.html",
+          "ext": "html",
+          "required": true
+        },
+        {
+          "key": "report",
+          "label": "Excel报表",
+          "pattern": "*_C6A_report.xlsx",
+          "ext": "xlsx",
+          "required": true
+        },
+        {
+          "key": "screenshot",
+          "label": "运行截图",
+          "pattern": "*_C6A_overview.png",
+          "ext": "png",
+          "required": true
+        },
+        {
+          "key": "teaching",
+          "label": "教学说明",
+          "pattern": "*_C6A_教学说明.md",
+          "ext": "md",
+          "required": true
+        },
+        {
+          "key": "aar",
+          "label": "AAR",
+          "pattern": "*_C6A_AAR.md",
+          "ext": "md",
+          "required": true
+        },
+        {
+          "key": "ai-log",
+          "label": "AI日志",
+          "pattern": "*_C6A_AI日志.md",
+          "ext": "md",
+          "required": true
+        },
+        {
+          "key": "takeaway",
+          "label": "拿来说明",
+          "pattern": "*_C6A_拿来说明.md",
+          "ext": "md",
+          "required": true
+        }
+      ],
+      "levels": [
+        "数据结构化",
+        "Excel报表",
+        "交互网站",
+        "自动化系统"
+      ]
+    }
+  },
+  "scan": {
+    "source_dir": "",
+    "filename_regex": "^(lsa_S\\d{2})_(C\\d[A-D])_(.+)$"
+  }
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite20 C6A 提交数据仪表盘 · lsa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">◈</span> Elite20 · C6A 提交数据仪表盘</div>
+    <div class="topbar-right">
+      <span class="tag">姓名口径：lsa</span>
+      <a class="btn ghost" href="../lsa_C6A_report.xlsx" download>导出 Excel</a>
+      <button class="btn ghost" id="exportJson">导出 JSON</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="crumbs" id="crumbs"></nav>
+
+    <!-- 总览 -->
+    <section id="view-overview" class="view">
+      <div class="hero">
+        <div>
+          <h1>全班提交完成率，一眼看清</h1>
+          <p class="sub" id="heroSub">数据来源：结构化提交记录 · 姓名统一为 lsa</p>
+        </div>
+        <div class="hero-badge" id="heroBadge">—</div>
+      </div>
+
+      <div class="kpi-grid" id="kpis"></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head"><h2>状态构成</h2><span class="muted">完整 / 部分 / 缺失</span></div>
+          <div class="donut-wrap">
+            <div class="donut" id="donut"><div class="donut-center"><b id="donutRate">—</b><small>完整率</small></div></div>
+            <div class="legend" id="legend"></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h2>关键洞察</h2><span class="muted">来自当前数据快照</span></div>
+          <ul class="insights" id="insights"></ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2>学生 × 挑战 热力矩阵</h2><span class="muted">点击单元格查看详情</span></div>
+        <div class="table-scroll"><table class="heat" id="heatTable"></table></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>提交明细</h2>
+          <div class="filters">
+            <input id="fSearch" type="search" placeholder="搜索学生ID / 文件名">
+            <select id="fChallenge"><option value="">全部挑战</option></select>
+            <select id="fStatus"><option value="">全部状态</option><option value="complete">完整</option><option value="partial">部分</option><option value="missing">缺失</option></select>
+            <select id="fSort"><option value="time-desc">时间 ↓</option><option value="time-asc">时间 ↑</option><option value="rate-desc">到位率 ↓</option><option value="rate-asc">到位率 ↑</option></select>
+          </div>
+        </div>
+        <div class="table-scroll"><table class="detail" id="detailTable"></table></div>
+        <div class="pager"><span id="pagerInfo"></span><button class="btn ghost" id="prevPage">上一页</button><button class="btn ghost" id="nextPage">下一页</button></div>
+      </div>
+    </section>
+
+    <!-- 学生详情 -->
+    <section id="view-student" class="view hidden">
+      <div class="panel-head"><h1 id="studentTitle">学生详情</h1><p class="sub" id="studentSub"></p></div>
+      <div class="card-grid" id="studentCards"></div>
+    </section>
+
+    <!-- 挑战详情 -->
+    <section id="view-challenge" class="view hidden">
+      <div class="panel-head"><h1 id="challengeTitle">挑战详情</h1><p class="sub" id="challengeSub"></p></div>
+      <div class="card"><div class="table-scroll"><table class="detail" id="challengeTable"></table></div></div>
+    </section>
+  </main>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">×</button>
+      <h3 id="modalTitle">文件</h3>
+      <pre id="modalBody"></pre>
+      <button class="btn" id="modalDownload">下载此文件清单</button>
+    </div>
+  </div>
+
+  <footer class="footer">lsa_C6A_dashboard · 零依赖静态站点 · 双击 index.html 即可运行</footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
